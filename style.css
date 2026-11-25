@@ -1,0 +1,68 @@
+/* Brädspelsklubben Tärningen: färger och typsnitt 
+margin: 0(top) 0(under) 0(höger) 0(vänster) */
+
+* {
+  box-sizing: border-box;
+  align-self: centered;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, Helvetica, Arial;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #2b2118;
+  background-color: #fbf7f2;
+
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  color: #b5502b;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+a {
+  font-weight: bold;
+  color: #1d5c63;
+}
+
+a:hover {
+  color: #b5502b;
+  text-decoration: none;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #1d5c63;
+}
+
+.button {
+  background-color: #b5502b;
+  color: #ffffff;
+  border: 1px solid #1d5c63;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}

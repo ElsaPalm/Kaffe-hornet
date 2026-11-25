@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kafé Hörnet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">Start</a>
+        <a href="Meny.html">Meny</a>
+        <a href="booking.html">Boka bord</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Boka bord</h1>
+      <p>
+        Fyll i formuläret så bekräftar vi via e-post inom en timme under
+        öppettid. Sällskap över 8 personer: ring oss.
+      </p>
+
+      <form action="submit_booking.php" method="post">
+        <label for="name">Namn:</label>
+        <input type="text" id="name" name="name" required />
+        <p>
+          <label for="email">E-post:</label>
+          <input type="email" id="email" name="email" required />
+        </p>
+        <p>
+          <label for="date">Datum:</label>
+          <input type="date" id="date" name="date" required />
+        </p>
+        <p>
+          <label for="time">Tid:</label>
+          <input type="list" id="time" name="time" required />
+        </p>
+        <p>
+          <label for="guests">Antal gäster:</label>
+          <input
+            type="list"
+            id="guests"
+            name="guests"
+            min="1"
+            max="8"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="message">Meddelande: (Frivilligt)</label>
+        </p>
+
+        <p>
+          <textarea id="message"></textarea>
+        </p>
+        <button type="submit">Boka bord</button>
+      </form>
+    </main>
+
+    <h2>Bra att veta</h2>
+    <p>
+      Bordet hålls i 15 minuter efter bokad tid. </p>
+    
+    <p>Vi har barnstolar och plats
+      för barnvagn. - Hundar är välkomna på uteserveringen.
+    </p>
+
+    <footer>
+      <p>
+        - Hitta hit: Hörngatan 12, 118 65 Stockholm. Två minuter från
+        Mariatorgets tunnelbana. - Öppettider: Måndag–fredag 07.30–18.00.
+        Lördag–söndag 09.00–17.00. - Kontakt: hej@kafehornet.example · 08-123
+        456 78 - © Kafé Hörnet 2026
+      </p>
+    </footer>
+  </body>
+</html>

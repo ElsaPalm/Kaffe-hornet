@@ -1,31 +1,88 @@
 <!doctype html>
 <html lang="sv">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
     <title>Kafé Hörnet</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-  </body>
     <header>
-      <ul>
-        <li>
-          <a href="index.html">start</a>
-        </li>
-      </ul>
-     <a href="booking.html">Booking</a>
-     <ul>
-        <li>
-          <a href="menu.html">Meny</a>
-        </li>
-      </ul>
- <body></body>
- <main>
-    <h1>Välkommen till cykelverkstaden</h1>
+      <section> 
+      <div class="header-content">
+        <a href="index.html" class="logo">Kafé Hörnet</a>
+</section>
+        <nav>
+          <a href="index.html" class="active">Start</a>
+          <a href="Meny.html">Meny</a>
+          <a href="booking.html">Boka bord</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="card">
+        <h2><strong>Fika som på farmors tid</strong></h2>
+        <p>
+          Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett
+          hörn som alltid är ledigt för dig. Välkommen in.
+        </p>
 
-</main>
-<footer>
-    <p>&copy; 2026 Kafé Hörnet. Address: Ljungvägen 34, 123 45 Stockholm.</p>
-</footer>
+      <section class="button" onclick="window.location.href='booking.html'">
+    Boka bord
+      </section>
+      </section class="card">
+      <section>
+        <article>
+          <h2>Veckans Favoriter</h2>
+          <p>
+            1. Kanelbulle – Kardemumma i degen, pärlsocker på toppen. Bakad kl
+            06.30. – 38 kr
+          </p>
+          <img
+            src="images/cinnamon-bun.svg"
+            alt="En bild på våra nybakade kanelbullar"
+            width="20%"
+          />
+        </article>
+        <article>
+          <p>
+            2. Latte – Dubbel espresso och skummad mjölk. Havremjölk utan extra
+            kostnad. – 49 kr
+          </p>
+          <img
+            src="images/latte.svg"
+            alt="En bild på en latte med skummad mjölk"
+            width="20%"
+            align="middle"
+          />
+        </article>
+        <article>
+          <p>
+            3. Dagens soppa – Just nu: rostad tomatsoppa med surdegsbröd och
+            örtolja. – 115 kr
+          </p>
+          <img
+            src="images/soup.svg"
+            alt="En bild på vår rostad tomatsoppa med surdegsbröd och örtolja"
+            width="20%"
+          />
+        </article>
+        <article>
+          <h3>Öppet just nu</h3>
+          <p>
+            Vi har öppet måndag–fredag 07.30–18.00 och helger 09.00–17.00. Du
+            hittar oss på Hörngatan 12, två minuter från Mariatorget.
+          </p>
+          <a href="Meny.html">Se hela menyn här</a>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <p>
+        - Hitta hit: Hörngatan 12, 118 65 Stockholm. Två minuter från
+        Mariatorgets tunnelbana. - Öppettider: Måndag–fredag 07.30–18.00.
+        Lördag–söndag 09.00–17.00. - Kontakt: hej@kafehornet.example · 08-123
+        456 78 - © Kafé Hörnet 2026
+      </p>
+    </footer>
   </body>
 </html>
