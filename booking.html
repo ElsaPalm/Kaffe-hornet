@@ -2,77 +2,138 @@
 <html lang="sv">
   <head>
     <meta charset="UTF-8" />
-    <title>Kafé Hörnet</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boka bord - Kafé Hörnet</title>
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
     <header>
+      <h1 class="logo">
+        <a href="index.html">Kafé Hörnet</a>
+      </h1>
       <nav>
         <a href="index.html">Start</a>
         <a href="Meny.html">Meny</a>
-        <a href="booking.html">Boka bord</a>
+        <a href="booking.html" class="active">Boka bord</a>
       </nav>
     </header>
+
     <main>
-      <h1>Boka bord</h1>
-      <p>
-        Fyll i formuläret så bekräftar vi via e-post inom en timme under
-        öppettid. Sällskap över 8 personer: ring oss.
-      </p>
+      <div class="booking-layout">
+        <section class="book">
+          <div class="book-form">
+            <h2>Boka bord</h2>
+            <p>
+              Fyll i formuläret så bekräftar vi via e-post inom en timme under
+              öppettid. Sällskap över 8 personer: ring oss.
+            </p>
+          </div>
 
-      <form action="submit_booking.php" method="post">
-        <label for="name">Namn:</label>
-        <input type="text" id="name" name="name" required />
-        <p>
-          <label for="email">E-post:</label>
-          <input type="email" id="email" name="email" required />
-        </p>
-        <p>
-          <label for="date">Datum:</label>
-          <input type="date" id="date" name="date" required />
-        </p>
-        <p>
-          <label for="time">Tid:</label>
-          <input type="list" id="time" name="time" required />
-        </p>
-        <p>
-          <label for="guests">Antal gäster:</label>
-          <input
-            type="list"
-            id="guests"
-            name="guests"
-            min="1"
-            max="8"
-            required
-          />
-        </p>
+          <form id="signup-form" novalidate>
+            <div class="form">
+              <label for="name">Namn:</label>
+              <input type="text" id="name" name="name" required />
+              <div class="error-message hidden" id="name-error">
+                Skriv in ditt namn
+              </div>
+            </div>
 
-        <p>
-          <label for="message">Meddelande: (Frivilligt)</label>
-        </p>
+            <div class="form">
+              <label for="email">E-post:</label>
+              <input type="email" id="email" name="email" required />
+              <div class="error-message hidden" id="email-error">
+                Skriv in en giltig e-postadress
+              </div>
+            </div>
 
-        <p>
-          <textarea id="message"></textarea>
-        </p>
-        <button type="submit">Boka bord</button>
-      </form>
+            <div class="form">
+              <label for="date">Datum:</label>
+              <input type="date" id="date" name="date" required />
+              <div class="error-message hidden" id="date-error">
+                Välj ett datum
+              </div>
+            </div>
+
+            <div class="form">
+              <label for="time">Tid:</label>
+              <select id="time" name="time" required>
+                <option value="">Välj tid</option>
+                <option value="09:00">09:00</option>
+                <option value="10:00">10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="12:00">12:00</option>
+                <option value="13:00">13:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+                <option value="16:00">16:00</option>
+              </select>
+              <div class="error-message hidden" id="time-error">
+                Välj en tid
+              </div>
+            </div>
+
+            <div class="form">
+              <label for="guests">Antal gäster:</label>
+              <select id="guests" name="guests" required>
+                <option value="">Välj antal gäster</option>
+                <option value="1">1 person</option>
+                <option value="2">2 personer</option>
+                <option value="3">3 personer</option>
+                <option value="4">4 personer</option>
+                <option value="5">5 personer</option>
+                <option value="6">6 personer</option>
+                <option value="7">7 personer</option>
+                <option value="8">8 personer</option>
+              </select>
+              <div class="error-message hidden" id="guests-error">
+                Välj antal gäster
+              </div>
+            </div>
+
+            <div class="form">
+              <label for="message">Meddelande (frivilligt):</label>
+              <textarea id="message" name="message"></textarea>
+            </div>
+
+            <button type="submit" class="button">Boka bord</button>
+          </form>
+
+          <div id="booking-confirmation" class="confirmation hidden">
+            <h2>Tack för din bokning!</h2>
+            <p id="confirmation-message"></p>
+          </div>
+        </section>
+        <section class="booking">
+          <div class="booking-text">
+            <h2><u>Bra att veta</u></h2>
+            <p>* Bordet hålls i 15 minuter efter bokad tid.</p>
+            <p>* Vi har barnstolar och plats för barnvagn.</p>
+            <p>* Hundar är välkomna på uteserveringen.</p>
+          </div>
+        </section>
+      </div>
     </main>
-
-    <h2>Bra att veta</h2>
-    <p>
-      Bordet hålls i 15 minuter efter bokad tid. </p>
-    
-    <p>Vi har barnstolar och plats
-      för barnvagn. - Hundar är välkomna på uteserveringen.
-    </p>
-
     <footer>
-      <p>
-        - Hitta hit: Hörngatan 12, 118 65 Stockholm. Två minuter från
-        Mariatorgets tunnelbana. - Öppettider: Måndag–fredag 07.30–18.00.
-        Lördag–söndag 09.00–17.00. - Kontakt: hej@kafehornet.example · 08-123
-        456 78 - © Kafé Hörnet 2026
-      </p>
+      <div class="footer-box">
+        <div class="footer-div">
+          <p><strong>Hitta hit:</strong></p>
+          <p>Hörngatan 12, 118 65 Stockholm.</p>
+          <p>Två minuter från Mariatorgets tunnelbana.</p>
+        </div>
+        <div class="footer-div">
+          <p><strong>Öppettider:</strong></p>
+          <p>Måndag–fredag 07.30–18.00</p>
+          <p>Lördag–söndag 09.00–17.00.</p>
+        </div>
+        <div class="footer-div">
+          <p><strong>Kontakta oss</strong></p>
+          <div class="special-link">hej@kafehornet.example</div>
+          <p>08-123 456 78</p>
+        </div>
+        <div class="logo"><p>© Kafé Hörnet 2026</p></div>
+      </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>

@@ -1,68 +1,468 @@
-/* Brädspelsklubben Tärningen: färger och typsnitt 
-margin: 0(top) 0(under) 0(höger) 0(vänster) */
-
 * {
   box-sizing: border-box;
-  align-self: centered;
 }
 
-* {
-  box-sizing: border-box;
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 40px;
+  width: 100%;
 }
 
 body {
   font-family: system-ui, Helvetica, Arial;
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1.6;
   color: #2b2118;
+  line-height: 1, 6;
   background-color: #fbf7f2;
-
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 0 16px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
 }
 
-h1,
-h2 {
+main {
+  padding: 0 16px;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  flex: 1;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  font-size: 14px;
+  padding: 4px 8px;
+}
+
+/* viktig för mobil*/
+img {
+  width: 100%;
+  object-fit: cover;
+}
+
+h2,
+h3 {
   font-family: Georgia, serif;
-  line-height: 1.2;
-  color: #b5502b;
+  color: #2b2118;
 }
 
 h1 {
-  font-size: 2.5rem;
+  font-size: 22px;
 }
 
 h2 {
-  font-size: 1.5rem;
+  font-size: 18px;
+}
+
+h3 {
+  font-size: 16px;
 }
 
 a {
-  font-weight: bold;
-  color: #1d5c63;
-}
-
-a:hover {
-  color: #b5502b;
+  font-weight: normal;
+  color: #2b2118;
   text-decoration: none;
 }
 
-.card {
-  background-color: #ffffff;
-  padding: 16px;
-  border-radius: 10px;
-  border: 1px solid #1d5c63;
+nav a:hover {
+  color: #2b2118;
+  text-decoration: underline;
+  text-decoration-color: #b5502b;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+nav a.active {
+  color: #2b2118;
+  text-decoration: underline;
+  text-decoration-color: #b5502b;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
 }
 
 .button {
   background-color: #b5502b;
   color: #ffffff;
-  border: 1px solid #1d5c63;
-  border-radius: 6px;
+  text-size: 12px;
+  border-radius: 8px;
   text-decoration: none;
+  padding: 12px 24px;
+  border: none;
+}
+
+.menu .button {
+  align-self: center;
 }
 
 .button:hover {
-  background-color: #000000;
+  background-color: #8f3e20;
   color: #ffffff;
 }
+
+.special-link {
+  color: #b5502b;
+  text-decoration: underline;
+}
+
+/* startsida där meny favoriterna displayas */
+
+.favorits {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0;
+}
+
+.favorits article {
+  flex: 1;
+  border: 1px solid #e6dccf;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.favorits h3 {
+  margin: 8px 16px;
+}
+
+.favorits p {
+  margin: 8px 16px;
+}
+
+.favorits img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.menu-categori h2 {
+  text-align: center;
+}
+
+.open {
+  flex: 1;
+  padding: 12px 24px;
+  margin: 34px 24px;
+  background-color: #f1e8dc;
+  border-radius: 8px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.hero-image,
+.hero-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-text .button {
+  margin-top: 20px;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+footer {
+  background-color: #f1e8dc;
+  width: 100%;
+  padding: 20px;
+}
+
+.footer-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 700px;
+  margin: 0 auto;
+  gap: 2px;
+  font-size: 10px;
+}
+
+.footer-div {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.footer-box .logo {
+  flex: 0 0 100%;
+  text-align: center;
+  padding: 0;
+  color: grey;
+}
+
+/* MENY SIDA */
+/* Meny sidan */
+.full-menu {
+  background-color: #ffffff;
+  padding: 10px;
+  max-width: 1100px;
+  margin: 10px auto;
+  text-align: justify;
+  border-radius: 8px;
+  border: 1px solid #d0c6b8;
+}
+
+.menu-text,
+.menu-button {
+  text-align: center;
+}
+
+.product-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #d8c8a9;
+}
+.product-name {
+  font-weight: bold;
+}
+
+.product-description {
+  flex: 1;
+  color: #2b2118;
+  font-size: 13px;
+}
+
+.product-price {
+  color: #b5502b;
+  font-weight: bold;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.product .vegan {
+  color: #ffffff;
+  background-color: #5e7f5a;
+  border-radius: 10px;
+  padding: 2px 6px;
+  font-size: 10px;
+}
+
+.full-menu .button {
+  display: table;
+  margin: 30px auto 10px;
+}
+
+/* Boka bord knapp */
+.book-table {
+  display: block;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #9b652e;
+  text-decoration: none;
+  margin: 25px auto;
+}
+
+.book-table:hover {
+  color: #49351f;
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}
+
+#guests {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #2b2118;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* bokningssida */
+
+.booking {
+  margin: 10px auto;
+  padding: 5px;
+  background-color: #f1e8dc;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.booking-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.book {
+  max-width: 699px;
+  text-align: center;
+}
+
+.book .form {
+  padding: 10px;
+}
+
+.booking {
+  margin: 10px auto;
+  padding: 5px;
+  background-color: #f1e8dc;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.booking-text {
+  text-align: center;
+  font-size: 16px;
+}
+
+.booking-text ul {
+  display: inline-block;
+  text-align: left;
+  padding-left: 20px;
+}
+
+/* bekräftelse vid bokning */
+.confirmation {
+  background-color: #a0bf9d;
+  color: #5e7f5a;
+  border-radius: 12px;
+  border: 1px solid #e6dccf;
+}
+
+/* felmeddelanden vid bookning */
+.error-message {
+  color: #c0392b;
+}
+
+@media (min-width: 700px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .booking-layout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .book,
+  .booking {
+    flex: 1;
+    max-width: none;
+  }
+
+  .booking {
+    margin: 10px 0;
+    margin: 30px;
+  }
+
+  .product {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+
+  .product-name {
+    flex: 0 0 auto;
+  }
+
+  .product-description {
+    flex: 1;
+    width: auto;
+  }
+
+  .product-price {
+    white-space: nowrap;
+  }
+
+  .favorits,
+  .hero {
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+  }
+
+  .book,
+  .booking {
+    flex: 1;
+    max-width: none;
+  }
+
+  .booking {
+    margin: 10px 0;
+  }
+}
+
+@media (max-width: 699px) {
+  .product {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px 12px;
+  }
+
+  .product-name {
+    flex: 0 0 100%;
+  }
+
+  .product-description {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+  }
+
+  .product-price {
+    white-space: nowrap;
+    padding: 0;
+  }
+}
+
+/* färgkoder från uppgift:
+
+|---|---|
+| Bakgrund | `#FBF7F2` (varm vit) |
+| Text | `#2B2118` (mörkbrun) |
+| Accent (knappar, länkar, priser) | `#B5502B` (terrakotta) |
+| Accent mörk (hover) | `#8F3E20` |
+| Grön (etiketter, bekräftelse) | `#5E7F5A` |
+| Ljus ruta | `#F1E8DC` |
+| Kort | vit med 1 px ram `#E6DCCF`, hörnradie 12 px |
+| Fel | `#C0392B` |
+| Rubriker | Georgia, serif |
+| Brödtext | system-ui / Helvetica / Arial, 18 px, radavstånd 1,6 |
+| Max innehållsbredd | 1100 px, centrerad, 24 px marginal i sidled |
+| Knapp | accentfärg, vit text, 12 px / 24 px padding, hörnradie 8 px |
+| Brytpunkt mobil | under 700 px | */

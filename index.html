@@ -1,88 +1,73 @@
 <!doctype html>
 <html lang="sv">
   <head>
-    <meta charset="utf-8" />
-    <title>Kafé Hörnet</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meny - Kafé Hörnet</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
-      <section> 
-      <div class="header-content">
-        <a href="index.html" class="logo">Kafé Hörnet</a>
-</section>
-        <nav>
-          <a href="index.html" class="active">Start</a>
-          <a href="Meny.html">Meny</a>
-          <a href="booking.html">Boka bord</a>
-        </nav>
-      </div>
+      <h1 class="logo">
+        <a href="index.html">Kafé Hörnet</a>
+      </h1>
+      <nav>
+        <a href="index.html" class="active">Start</a>
+        <a href="Meny.html">Meny</a>
+        <a href="booking.html">Boka bord</a>
+      </nav>
     </header>
     <main>
-      <section class="card">
-        <h2><strong>Fika som på farmors tid</strong></h2>
-        <p>
-          Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett
-          hörn som alltid är ledigt för dig. Välkommen in.
-        </p>
+      <section class="hero">
+        <div class="hero-text">
+          <h2>Fika som på farmors tid</h2>
+          <p>Nybakat, gott kaffe och en plats för dig.</p>
+          <a href="booking.html" class="button">Boka bord</a>
+        </div>
 
-      <section class="button" onclick="window.location.href='booking.html'">
-    Boka bord
+        <div class="hero-image">
+          <img src="images/hero.svg" alt="Vårt kafé" />
+        </div>
       </section>
-      </section class="card">
+
       <section>
-        <article>
-          <h2>Veckans Favoriter</h2>
-          <p>
-            1. Kanelbulle – Kardemumma i degen, pärlsocker på toppen. Bakad kl
-            06.30. – 38 kr
-          </p>
-          <img
-            src="images/cinnamon-bun.svg"
-            alt="En bild på våra nybakade kanelbullar"
-            width="20%"
-          />
-        </article>
-        <article>
-          <p>
-            2. Latte – Dubbel espresso och skummad mjölk. Havremjölk utan extra
-            kostnad. – 49 kr
-          </p>
-          <img
-            src="images/latte.svg"
-            alt="En bild på en latte med skummad mjölk"
-            width="20%"
-            align="middle"
-          />
-        </article>
-        <article>
-          <p>
-            3. Dagens soppa – Just nu: rostad tomatsoppa med surdegsbröd och
-            örtolja. – 115 kr
-          </p>
-          <img
-            src="images/soup.svg"
-            alt="En bild på vår rostad tomatsoppa med surdegsbröd och örtolja"
-            width="20%"
-          />
-        </article>
-        <article>
-          <h3>Öppet just nu</h3>
+        <h2>Veckans Favoriter</h2>
+        <div class="favorits"></div>
+      </section>
+
+      <div>
+        <article class="open">
+          <h2>Öppet just nu</h2>
           <p>
             Vi har öppet måndag–fredag 07.30–18.00 och helger 09.00–17.00. Du
             hittar oss på Hörngatan 12, två minuter från Mariatorget.
           </p>
-          <a href="Meny.html">Se hela menyn här</a>
+          <p>
+            <a href="Meny.html" class="special-link">Se hela menyn här</a>
+          </p>
         </article>
-      </section>
+      </div>
     </main>
     <footer>
-      <p>
-        - Hitta hit: Hörngatan 12, 118 65 Stockholm. Två minuter från
-        Mariatorgets tunnelbana. - Öppettider: Måndag–fredag 07.30–18.00.
-        Lördag–söndag 09.00–17.00. - Kontakt: hej@kafehornet.example · 08-123
-        456 78 - © Kafé Hörnet 2026
-      </p>
+      <div class="footer-box">
+        <div class="footer-div">
+          <p><strong>Hitta hit:</strong></p>
+          <p>Hörngatan 12, 118 65 Stockholm.</p>
+          <p>Två minuter från Mariatorgets tunnelbana.</p>
+        </div>
+        <div class="footer-div">
+          <p><strong>Öppettider:</strong></p>
+          <p>Måndag–fredag 07.30–18.00</p>
+          <p>Lördag–söndag 09.00–17.00.</p>
+        </div>
+        <div class="footer-div">
+          <p><strong>Kontakta oss</strong></p>
+          <div class="special-link">hej@kafehornet.example</div>
+          <p>08-123 456 78</p>
+        </div>
+        <div class="logo"><p>© Kafé Hörnet 2026</p></div>
+      </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
