@@ -1,22 +1,24 @@
-// Startsida: Veckans favoriter
 const favorits = [
   {
     namn: "Kanelbulle",
     beskrivning: "Kanel i degen, pärlsocker på toppen.",
     pris: 38,
     bild: "images/cinnamon-bun.svg",
+    alt: "En kanelbulle med pärlsocker",
   },
   {
     namn: "Latte",
     beskrivning: "Dubbel espresso och skummad mjölk.",
     pris: 49,
     bild: "images/latte.svg",
+    alt: "En latte med skummad mjölk",
   },
   {
     namn: "Dagens soppa",
     beskrivning: "Rostad tomatsoppa med surdegsbröd.",
     pris: 115,
     bild: "images/soup.svg",
+    alt: "En skål med rostad tomatsoppa",
   },
 ];
 
@@ -32,7 +34,7 @@ if (container) {
       "<img src='" +
       favorit.bild +
       "' alt='" +
-      favorit.namn +
+      favorit.alt +
       "'>" +
       "<h3>" +
       favorit.namn +
