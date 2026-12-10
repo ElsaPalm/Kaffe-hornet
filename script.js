@@ -1,54 +1,3 @@
-const favorits = [
-  {
-    namn: "Kanelbulle",
-    beskrivning: "Kanel i degen, pärlsocker på toppen.",
-    pris: 38,
-    bild: "images/cinnamon-bun.svg",
-    alt: "En kanelbulle med pärlsocker",
-  },
-  {
-    namn: "Latte",
-    beskrivning: "Dubbel espresso och skummad mjölk.",
-    pris: 49,
-    bild: "images/latte.svg",
-    alt: "En latte med skummad mjölk",
-  },
-  {
-    namn: "Dagens soppa",
-    beskrivning: "Rostad tomatsoppa med surdegsbröd.",
-    pris: 115,
-    bild: "images/soup.svg",
-    alt: "En skål med rostad tomatsoppa",
-  },
-];
-
-// Hämtar platsen där favoriterna ska visas
-const container = document.querySelector(".favorits");
-
-if (container) {
-  for (let i = 0; i < favorits.length; i++) {
-    const favorit = favorits[i];
-
-    container.innerHTML +=
-      "<article>" +
-      "<img src='" +
-      favorit.bild +
-      "' alt='" +
-      favorit.alt +
-      "'>" +
-      "<h3>" +
-      favorit.namn +
-      "</h3>" +
-      "<p>" +
-      favorit.beskrivning +
-      "</p>" +
-      "<span class='product-price'>" +
-      favorit.pris +
-      " kr</span>" +
-      "</article>";
-  }
-}
-
 // Filtrerar menylistorna när man klickar på knapparna
 const filterButtons = document.querySelectorAll(".filter-button");
 const menuCategories = document.querySelectorAll(".menu-categori");
@@ -112,19 +61,13 @@ if (form) {
 
     if (emailInput.value.includes("@")) {
       emailError.classList.add("hidden");
-      emailInput.style.border = "";
     } else {
       emailError.classList.remove("hidden");
       allOk = false;
     }
 
-    const selectedDate = new Date(dateInput.value);
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
-
-    if (dateInput.value !== "" && selectedDate >= today) {
+    if (dateInput.value !== "") {
       dateError.classList.add("hidden");
-      dateInput.style.border = "";
     } else {
       dateError.classList.remove("hidden");
       allOk = false;
@@ -132,7 +75,6 @@ if (form) {
 
     if (timeInput.value !== "") {
       timeError.classList.add("hidden");
-      timeInput.style.border = "";
     } else {
       timeError.classList.remove("hidden");
       allOk = false;
@@ -140,14 +82,13 @@ if (form) {
 
     if (guestsInput.value !== "") {
       guestsError.classList.add("hidden");
-      guestsInput.style.border = "";
     } else {
       guestsError.classList.remove("hidden");
       allOk = false;
     }
 
     if (allOk) {
-      ((confirmationMessage.textContent =
+      confirmationMessage.textContent =
         "Tack " +
         nameInput.value +
         "! Vi har tagit emot din bokning för " +
@@ -158,8 +99,9 @@ if (form) {
         timeInput.value +
         ". Du får en bekräftelse på " +
         emailInput.value +
-        "."),
-        (form.style.display = "none"));
+        ".";
+
+      form.style.display = "none";
       confirmation.classList.remove("hidden");
     }
   });
