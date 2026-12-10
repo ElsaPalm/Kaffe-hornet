@@ -255,7 +255,6 @@ footer {
 .product-price {
   color: #b5502b;
   font-weight: bold;
-  padding: 15px;
   font-size: 14px;
   padding: 15px 0 15px 16px;
 }
@@ -402,8 +401,24 @@ footer {
     width: auto;
   }
 
-  .product-price {
-    white-space: nowrap;
+  @media (max-width: 699px) {
+    .product {
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: row;
+      align-items: center;
+      gap: 4px 12px;
+    }
+
+    .product-name {
+      flex: 0 0 100%;
+    }
+
+    .product-description {
+      flex: 1;
+      width: auto;
+      min-width: 0;
+    }
   }
 
   .favorits,
@@ -441,11 +456,6 @@ footer {
     flex: 1;
     width: auto;
     min-width: 0;
-  }
-
-  .product-price {
-    white-space: nowrap;
-    padding: 0;
   }
 }
 
